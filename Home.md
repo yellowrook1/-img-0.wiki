@@ -4,5 +4,5 @@
 sequenceDiagram
 Alice->>Bob: Hi Bob
 Bob->>Alice: Hi Alice
-```
+```m
 $$sqrt{1}$$
